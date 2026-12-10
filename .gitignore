@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Chroma vector stores (regenerable)
+project/VectorStore_InsureLLM_Data/
+project/insureLM-vectorStore/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Project instructions
+CLAUDE.md
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.claude/agents/rag-debugger.md
